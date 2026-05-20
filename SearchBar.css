@@ -1,0 +1,9 @@
+.search-bar{
+  width:100%;
+  max-width:500px;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  margin-bottom:40px;
+}
